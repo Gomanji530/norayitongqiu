@@ -56,7 +56,7 @@ nav {
 }
 nav.scrolled { box-shadow: 0 1px 8px rgba(0,0,0,0.06); }
 .nav-inner {
-  max-width: 1000px; margin: 0 auto;
+  max-width: 1200px; margin: 0 auto;
   display: flex; align-items: center; justify-content: space-between;
   padding: 1.1rem 2.5rem;
 }
@@ -65,11 +65,11 @@ nav.scrolled { box-shadow: 0 1px 8px rgba(0,0,0,0.06); }
   color: var(--ink); text-decoration: none;
   letter-spacing: 0.01em;
 }
-.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links { display: flex; gap: 1.25rem; list-style: none; align-items: center; }
 .nav-links a {
   font-size: 0.82rem; font-weight: 400;
   color: var(--ink-muted); text-decoration: none;
-  letter-spacing: 0.02em; transition: color 0.2s;
+  letter-spacing: 0.02em; transition: color 0.2s; white-space: nowrap;
 }
 .nav-links a:hover { color: var(--ink); }
 .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
@@ -257,6 +257,7 @@ nav.scrolled { box-shadow: 0 1px 8px rgba(0,0,0,0.06); }
 .pub-journal {
   font-size: 0.78rem; color: var(--ink-muted); font-style: italic;
 }
+.project-actions { margin-top: 1rem; }
 
 /* ── BOOKS ── */
 .book-card {
@@ -442,7 +443,7 @@ footer {
 .beyond-grid p + p { margin-top: 1rem; }
 
 /* ── RESPONSIVE ── */
-@media (max-width: 720px) {
+@media (max-width: 980px) {
   .hero { padding: 7.5rem 1.5rem 3rem; }
   .hero h1 { font-size: 2.2rem; }
   .hero-grid { grid-template-columns: 1fr; gap: 1.5rem; }
@@ -482,6 +483,7 @@ footer {
     <li><a href="#about">About</a></li>
     <li><a href="#research">Research</a></li>
     <li><a href="#publications">Publications</a></li>
+    <li><a href="#digital-humanities">Digital Humanities</a></li>
     <li><a href="#presentations">Presentations</a></li>
     <li><a href="#teaching">Teaching</a></li>
     <li><a href="#leadership">Leadership</a></li>
@@ -790,6 +792,25 @@ footer {
       </div>
     </div>
 
+  </div>
+</section>
+
+<!-- DIGITAL HUMANITIES PROJECT -->
+<section class="section-white" id="digital-humanities">
+  <div class="section-inner fade-in">
+    <div class="section-label"><h2>Digital Humanities Project</h2></div>
+
+    <div class="pub-item">
+      <div class="pub-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6.5 10.5 10.5 6.5"/><path d="M13.5 6.5 17.5 10.5"/><path d="M17.5 13.5 13.5 17.5"/><path d="M10.5 17.5 6.5 13.5"/><path d="M7 12h10"/></svg></div>
+      <div class="pub-content">
+        <p class="pub-citation"><strong><a href="cbdb_project/network/network_20260516.html" target="_blank" rel="noopener noreferrer">CBDB Science and Technical Personnel Network</a></strong></p>
+        <p class="pub-citation">Interactive D3 network visualization and exploratory analysis of science and technical personnel in the China Biographical Database, focusing on kinship, association ties, entry routes, and short paths to senior officials from 600 to 1912.</p>
+        <div class="pub-meta"><span class="pub-status invited">Digital Project</span><span class="pub-journal">4,422 technical personnel &middot; 22,343 nodes &middot; 33,609 relationships</span></div>
+        <div class="hero-actions project-actions">
+          <a href="cbdb_project/network/network_20260516.html" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View Network</a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
